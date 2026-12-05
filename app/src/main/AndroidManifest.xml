@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Koneksi internet untuk Firebase -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <!-- Izin notifikasi -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <!-- Memulihkan pengingat setelah HP dinyalakan -->
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+
+    <application
+        android:allowBackup="true"
+        android:label="PetLog"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.PetLog">
+
+        <!-- Login menjadi halaman pertama -->
+        <activity
+            android:name=".LoginActivity"
+            android:exported="true">
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+        </activity>
+
+        <!-- Halaman registrasi -->
+        <activity
+            android:name=".RegisterActivity"
+            android:exported="false" />
+
+        <!-- Dashboard -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+
+        <!-- Profil Pengguna -->
+        <activity
+            android:name=".ProfileActivity"
+            android:exported="false" />
+
+        <!-- Data Hewan -->
+        <activity
+            android:name=".PetDetailActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".PetFormActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".PetListActivity"
+            android:exported="false" />
+
+        <!-- Kesehatan -->
+        <activity
+            android:name=".HealthFormActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".HealthListActivity"
+            android:exported="false" />
+
+        <!-- Jadwal Perawatan -->
+        <activity
+            android:name=".ScheduleFormActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ScheduleListActivity"
+            android:exported="false" />
+
+        <!-- Penerima notifikasi jadwal -->
+        <receiver
+            android:name=".ReminderReceiver"
+            android:enabled="true"
+            android:exported="false" />
+
+        <!-- Pemulihan pengingat setelah HP dinyalakan -->
+        <receiver
+            android:name=".BootReceiver"
+            android:enabled="true"
+            android:exported="true">
+
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+            </intent-filter>
+
+        </receiver>
+
+    </application>
+
+</manifest>

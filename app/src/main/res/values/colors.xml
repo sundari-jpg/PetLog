@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Vintage Beach Summer -->
+    <color name="primary">#775537</color>
+    <color name="primary_dark">#62442E</color>
+    <color name="accent">#FBE29D</color>
+
+    <!-- Main background -->
+    <color name="background">#F1F1F1</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- Palette aliases for existing layouts -->
+    <color name="soft_mint">#C0DDDA</color>
+    <color name="soft_peach">#FBE29D</color>
+    <color name="soft_yellow">#FBE29D</color>
+    <color name="soft_green">#C0DDDA</color>
+    <color name="soft_lavender">#F1F1F1</color>
+
+    <!-- Text -->
+    <color name="text_primary">#4D392A</color>
+    <color name="text_secondary">#897B6D</color>
+
+    <!-- Supporting colors -->
+    <color name="border">#E4DED6</color>
+    <color name="error">#C75B50</color>
+    <color name="success">#587D72</color>
+
+    <!-- Summer palette -->
+    <color name="summer_sky">#C0DDDA</color>
+    <color name="summer_coral">#775537</color>
+    <color name="summer_sand">#FBE29D</color>
+
+</resources>

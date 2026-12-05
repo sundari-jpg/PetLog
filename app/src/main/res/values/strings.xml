@@ -1,0 +1,368 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- NAMA APLIKASI -->
+    <string name="app_name">PetLog</string>
+
+    <!-- LOGIN -->
+    <string name="login_logo_emoji">&#x1F43E;</string>
+    <string name="login_tagline">Pet Care and Health Tracker</string>
+    <string name="login_welcome">Selamat Datang!</string>
+    <string name="login_subtitle">Masuk untuk mengelola perawatan hewan kesayanganmu.</string>
+    <string name="login_email">Email</string>
+    <string name="login_password">Password</string>
+    <string name="login_button">Masuk</string>
+    <string name="login_go_register">Belum punya akun? Daftar</string>
+    <string name="login_footer">Care for your pets, every day.</string>
+
+    <!-- REGISTRASI -->
+    <string name="register_tagline">Buat akun dan mulai merawat hewanmu</string>
+    <string name="register_title">Buat Akun Baru</string>
+    <string name="register_subtitle">Lengkapi informasi berikut untuk mendaftar.</string>
+    <string name="register_name_hint">Nama lengkap</string>
+    <string name="register_email_hint">Email</string>
+    <string name="register_password_hint">Password</string>
+    <string name="register_confirm_password_hint">Konfirmasi password</string>
+    <string name="register_button">Daftar Sekarang</string>
+    <string name="register_go_login">Sudah punya akun? Masuk</string>
+
+    <!-- DASHBOARD -->
+    <string name="dashboard_brand">PetLog</string>
+    <string name="dashboard_tagline">PET CARE &amp; HEALTH TRACKER</string>
+    <string name="dashboard_header_emoji">&#x1F43E;</string>
+    <string name="dashboard_greeting_default">Halo, Pet Lover! &#x1F44B;</string>
+    <string name="dashboard_description">Semua kebutuhan perawatan si kecil dalam satu tempat.</string>
+    <string name="dashboard_summary_title">Ringkasan</string>
+    <string name="dashboard_pets_icon_description">Ikon hewan</string>
+    <string name="dashboard_pets_label">HEWAN PELIHARAAN</string>
+    <string name="dashboard_zero">0</string>
+    <string name="dashboard_pets_caption">Hewan terdaftar</string>
+    <string name="dashboard_schedule_icon_description">Ikon jadwal</string>
+    <string name="dashboard_schedules_label">JADWAL AKTIF</string>
+    <string name="dashboard_schedules_caption">Perawatan mendatang</string>
+    <string name="dashboard_nearest_schedule">Jadwal terdekat</string>
+    <string name="dashboard_view_all">Lihat semua &#x2192;</string>
+    <string name="dashboard_empty_icon_description">Tidak ada jadwal</string>
+    <string name="dashboard_no_schedule_title">Belum ada jadwal</string>
+    <string name="dashboard_no_schedule_description">Jadwal perawatan hewanmu akan muncul di sini.</string>
+    <string name="dashboard_calendar_emoji">&#x1F4C5;</string>
+    <string name="dashboard_next_schedule_title_placeholder">Jenis perawatan</string>
+    <string name="dashboard_next_schedule_pet_placeholder">Untuk: Nama Hewan</string>
+    <string name="dashboard_next_schedule_datetime_placeholder">Tanggal dan waktu</string>
+    <string name="dashboard_footer">Made with care for your little companions. &#x1F43E;</string>
+    <string name="dashboard_logo_description">Logo PetLog</string>
+
+    <!-- DATA HEWAN -->
+    <string name="pet_list_title">Data Hewan Peliharaan</string>
+    <string name="pet_list_subtitle">Kelola informasi hewan kesayanganmu</string>
+    <string name="pet_list_search_hint">Cari nama, jenis, atau ras hewan...</string>
+    <string name="pet_list_empty">Belum ada data hewan.\nTambahkan hewan peliharaanmu!</string>
+    <string name="pet_list_add_description">Tambah hewan</string>
+
+    <!-- PILIHAN KESEHATAN -->
+    <string-array name="health_types">
+        <item>Vaksinasi</item>
+        <item>Pemeriksaan</item>
+        <item>Pengobatan</item>
+        <item>Vitamin</item>
+        <item>Perawatan lainnya</item>
+    </string-array>
+
+    <!-- PILIHAN JADWAL -->
+    <string-array name="schedule_types">
+        <item>Vaksinasi</item>
+        <item>Pemeriksaan rutin</item>
+        <item>Mandi</item>
+        <item>Grooming</item>
+        <item>Pemberian obat</item>
+        <item>Pemberian vitamin</item>
+        <item>Perawatan lainnya</item>
+    </string-array>
+
+
+    <!-- PET LIST -->
+    <string name="pet_list_not_found">Data hewan tidak ditemukan.</string>
+    <string name="pet_delete_title">Hapus Data Hewan</string>
+    <string name="pet_delete_confirmation">Apakah kamu yakin ingin menghapus data %1$s?</string>
+    <string name="pet_delete_positive">Hapus</string>
+    <string name="pet_delete_negative">Batal</string>
+    <string name="pet_delete_success">Data %1$s berhasil dihapus</string>
+    <string name="pet_delete_error">Gagal menghapus data</string>
+
+
+    <!-- PET DETAIL -->
+    <string name="pet_detail_header">Meet your little friend ♡</string>
+    <string name="pet_detail_subtitle">A little look into their world.</string>
+    <string name="pet_detail_photo_description">Foto hewan</string>
+    <string name="pet_detail_photo_placeholder">🐾</string>
+    <string name="pet_detail_name_placeholder">Nama Hewan</string>
+    <string name="pet_detail_type_placeholder">Jenis Hewan</string>
+    <string name="pet_detail_tagline">your favorite little companion ✨</string>
+    <string name="pet_detail_about_title">About them</string>
+    <string name="pet_detail_breed_label">Ras Hewan</string>
+    <string name="pet_detail_value_placeholder">-</string>
+    <string name="pet_detail_age_label">Umur</string>
+    <string name="pet_detail_gender_label">Jenis Kelamin</string>
+    <string name="pet_detail_notes_label">Catatan Tambahan</string>
+    <string name="pet_detail_edit_button">Edit Data Hewan</string>
+    <string name="pet_detail_delete_button">Hapus Data Hewan</string>
+
+
+    <!-- PET FORM -->
+    <string name="pet_form_title">Tambah Hewan</string>
+    <string name="pet_form_subtitle">Let\'s get to know your little friend!</string>
+    <string name="pet_form_photo_title">A little photo of them ♡</string>
+    <string name="pet_form_photo_description">Foto hewan peliharaan</string>
+    <string name="pet_form_photo_emoji">🐾</string>
+    <string name="pet_form_no_photo">No photo yet</string>
+    <string name="pet_form_choose_photo">Pilih Foto dari Galeri</string>
+    <string name="pet_form_photo_caption">Choose your favorite moment ✨</string>
+    <string name="pet_form_name_label">Nama Hewan</string>
+    <string name="pet_form_name_hint">Contoh: Milo</string>
+    <string name="pet_form_type_label">Jenis Hewan</string>
+    <string name="pet_form_type_hint">Contoh: Kucing</string>
+    <string name="pet_form_breed_label">Ras Hewan</string>
+    <string name="pet_form_breed_hint">Contoh: Persia</string>
+    <string name="pet_form_age_label">Umur</string>
+    <string name="pet_form_age_hint">Contoh: 3</string>
+    <string name="pet_form_gender_label">Jenis Kelamin</string>
+    <string name="pet_form_gender_hint">Jantan atau Betina</string>
+    <string name="pet_form_notes_label">Catatan Tambahan</string>
+    <string name="pet_form_notes_hint">Tambahkan catatan jika ada...</string>
+    <string name="pet_form_save_button">Simpan Data Hewan ♡</string>
+
+
+    <!-- PET FORM ACTIVITY -->
+    <string name="pet_form_edit_title">Edit Data Hewan</string>
+    <string name="pet_form_update_button">Simpan Perubahan</string>
+
+    <!-- PET PHOTO MESSAGES -->
+    <string name="pet_form_photo_error">Gagal menyimpan foto. Silakan coba lagi.</string>
+    <string name="pet_form_photo_success">Foto hewan berhasil dipilih</string>
+
+    <!-- PET AGE UNITS -->
+    <string name="pet_age_month">Bulan</string>
+    <string name="pet_age_year">Tahun</string>
+
+    <string-array name="pet_age_units">
+        <item>@string/pet_age_month</item>
+        <item>@string/pet_age_year</item>
+    </string-array>
+
+    <!-- PET VALIDATION -->
+    <string name="pet_error_name">Nama hewan wajib diisi</string>
+    <string name="pet_error_type">Jenis hewan wajib diisi</string>
+    <string name="pet_error_breed">Ras hewan wajib diisi</string>
+    <string name="pet_error_age">Umur wajib diisi</string>
+    <string name="pet_error_age_invalid">Umur harus berupa angka lebih dari 0</string>
+    <string name="pet_error_age_month_limit">Untuk umur 12 bulan atau lebih, pilih Tahun</string>
+    <string name="pet_error_gender">Jenis kelamin wajib diisi</string>
+
+    <!-- PET SAVE MESSAGES -->
+    <string name="pet_form_add_success">Data hewan berhasil ditambahkan</string>
+    <string name="pet_form_add_error">Gagal menyimpan data hewan</string>
+    <string name="pet_form_update_success">Data hewan berhasil diperbarui</string>
+    <string name="pet_form_update_error">Gagal memperbarui data hewan</string>
+
+
+    <!-- PET ITEM -->
+    <string name="pet_item_photo_description">Foto hewan peliharaan</string>
+    <string name="pet_item_name_placeholder">Nama Hewan</string>
+    <string name="pet_item_type_placeholder">Jenis Hewan</string>
+    <string name="pet_item_breed_age_placeholder">Ras • Umur</string>
+    <string name="pet_item_gender_placeholder">Jenis Kelamin</string>
+
+    <string name="pet_item_breed_age_format">%1$s • %2$s %3$s</string>
+
+
+    <!-- PROFILE -->
+    <string name="profile_back_symbol">‹</string>
+    <string name="profile_back_description">Kembali</string>
+    <string name="profile_title">Profil Pengguna</string>
+    <string name="profile_photo_description">Foto profil pengguna</string>
+    <string name="profile_add_photo">Add Profil</string>
+    <string name="profile_choose_photo">Pilih Foto Profil</string>
+    <string name="profile_name_placeholder">Nama Pengguna</string>
+    <string name="profile_email_placeholder">email@example.com</string>
+    <string name="profile_registered">Akun Terdaftar</string>
+    <string name="profile_account_information">Informasi Akun</string>
+    <string name="profile_full_name">Nama Lengkap</string>
+    <string name="profile_email_label">Alamat Email</string>
+    <string name="profile_value_placeholder">-</string>
+    <string name="profile_logout">Keluar dari Akun</string>
+    <string name="profile_footer">PetLog - Pet Care and Health Tracker</string>
+
+
+    <!-- PROFILE ACTIVITY -->
+    <string name="profile_default_name">Pengguna PetLog</string>
+    <string name="profile_photo_open_error">Foto tidak dapat dibuka</string>
+    <string name="profile_photo_success">Foto profil berhasil diperbarui</string>
+    <string name="profile_photo_error">Gagal menyimpan foto profil</string>
+    <string name="profile_logout_title">Keluar dari Akun?</string>
+    <string name="profile_logout_message">Apakah kamu yakin ingin keluar dari akun PetLog?</string>
+    <string name="profile_cancel">Batal</string>
+    <string name="profile_logout_confirm">Keluar</string>
+    <string name="profile_logout_success">Berhasil keluar dari akun</string>
+
+
+    <string name="health_list_title">Kesehatan Hewan</string>
+    <string name="health_list_subtitle">Pantau riwayat kesehatan hewan peliharaanmu</string>
+    <string name="health_list_empty">🐾&#10;Belum ada catatan kesehatan&#10;Tambahkan riwayat kesehatan hewanmu</string>
+    <string name="health_list_add_description">Tambah catatan kesehatan</string>
+
+
+    <string name="health_item_icon">🐾</string>
+    <string name="health_item_type_placeholder">Vaksinasi</string>
+    <string name="health_item_pet_placeholder">Untuk: Milo</string>
+    <string name="health_item_date_placeholder">Tanggal: 25 November 2026</string>
+    <string name="health_item_vet_placeholder">Dokter: Dr. Hewan</string>
+    <string name="health_item_notes_placeholder">Catatan kesehatan</string>
+
+
+    <string name="health_form_title">Tambah Catatan Kesehatan</string>
+    <string name="health_form_subtitle">Lengkapi informasi kesehatan hewan peliharaanmu</string>
+    <string name="health_form_pet_label">Pilih Hewan</string>
+    <string name="health_form_type_label">Jenis Perawatan</string>
+    <string name="health_form_date_label">Tanggal Pemeriksaan</string>
+    <string name="health_form_date_button">Pilih Tanggal</string>
+    <string name="health_form_vet_label">Nama Dokter Hewan (Opsional)</string>
+    <string name="health_form_vet_hint">Contoh: Dr. Andi</string>
+    <string name="health_form_notes_label">Catatan Tambahan (Opsional)</string>
+    <string name="health_form_notes_hint">Tuliskan kondisi atau hasil pemeriksaan...</string>
+    <string name="health_form_save_button">Simpan Catatan</string>
+
+
+    <string name="health_form_no_pets">Tambahkan data hewan terlebih dahulu</string>
+    <string name="health_form_select_pet">Pilih Hewan Peliharaan</string>
+    <string name="health_form_select_type">Pilih Jenis Catatan</string>
+    <string name="health_form_edit_title">Edit Catatan Kesehatan</string>
+    <string name="health_form_update_button">Simpan Perubahan</string>
+    <string name="health_form_record_not_found">Catatan kesehatan tidak ditemukan</string>
+    <string name="health_form_error_pet">Pilih hewan peliharaan terlebih dahulu</string>
+    <string name="health_form_error_type">Pilih jenis catatan kesehatan</string>
+    <string name="health_form_error_date">Pilih tanggal pemeriksaan terlebih dahulu</string>
+    <string name="health_form_error_invalid_pet">Pilihan hewan tidak valid</string>
+    <string name="health_form_add_success">Catatan kesehatan berhasil ditambahkan</string>
+    <string name="health_form_update_success">Catatan kesehatan berhasil diperbarui</string>
+    <string name="health_form_save_error">Gagal menyimpan catatan kesehatan</string>
+
+
+    <string name="health_item_for_pet_format">Untuk: %1$s</string>
+    <string name="health_item_date_format">Tanggal: %1$s</string>
+    <string name="health_item_vet_format">Dokter: %1$s</string>
+    <string name="health_item_vet_empty">Dokter: Belum diisi</string>
+    <string name="health_item_notes_format">Catatan: %1$s</string>
+    <string name="health_item_notes_empty">Tidak ada catatan tambahan</string>
+
+    <string name="health_icon_vaccine">💉</string>
+    <string name="health_icon_checkup">🩺</string>
+    <string name="health_icon_medicine">💊</string>
+    <string name="health_icon_vitamin">🧴</string>
+    <string name="health_icon_default">🐾</string>
+
+
+    <string name="health_list_no_pets">Tambahkan data hewan terlebih dahulu</string>
+    <string name="health_delete_title">Hapus Catatan</string>
+    <string name="health_delete_confirmation">Apakah kamu yakin ingin menghapus catatan %1$s untuk %2$s?</string>
+    <string name="health_delete_positive">Hapus</string>
+    <string name="health_delete_negative">Batal</string>
+    <string name="health_delete_success">Catatan berhasil dihapus</string>
+    <string name="health_delete_error">Gagal menghapus catatan</string>
+
+
+    <string name="schedule_list_title">Jadwal Perawatan</string>
+    <string name="schedule_list_subtitle">Atur dan pantau jadwal perawatan hewanmu</string>
+    <string name="schedule_list_empty">📅&#10;Belum ada jadwal perawatan&#10;Tambahkan jadwal untuk hewan kesayanganmu</string>
+    <string name="schedule_list_add_description">Tambah jadwal perawatan</string>
+
+
+    <string name="schedule_item_icon">📅</string>
+    <string name="schedule_item_name_placeholder">Vaksinasi</string>
+    <string name="schedule_item_pet_placeholder">Untuk: Milo</string>
+    <string name="schedule_item_date_placeholder">Tanggal: 26 November 2026</string>
+    <string name="schedule_item_time_placeholder">Waktu: 09:00</string>
+    <string name="schedule_item_notes_placeholder">Catatan tambahan</string>
+
+
+    <string name="schedule_form_title">Tambah Jadwal</string>
+    <string name="schedule_form_subtitle">Lengkapi informasi jadwal perawatan hewan</string>
+    <string name="schedule_form_pet_label">Pilih Hewan</string>
+    <string name="schedule_form_type_label">Jenis Perawatan</string>
+    <string name="schedule_form_date_label">Tanggal Perawatan</string>
+    <string name="schedule_form_date_button">Pilih Tanggal</string>
+    <string name="schedule_form_time_label">Waktu Perawatan</string>
+    <string name="schedule_form_time_button">Pilih Waktu</string>
+    <string name="schedule_form_notes_label">Catatan Tambahan</string>
+    <string name="schedule_form_notes_hint">Masukkan catatan jika ada</string>
+    <string name="schedule_form_save_button">Simpan Jadwal</string>
+
+
+    <string name="schedule_delete_title">Hapus Jadwal</string>
+    <string name="schedule_delete_confirmation">Apakah kamu yakin ingin menghapus jadwal "%1$s" untuk %2$s?</string>
+    <string name="schedule_delete_positive">Hapus</string>
+    <string name="schedule_delete_negative">Batal</string>
+    <string name="schedule_delete_success">Jadwal berhasil dihapus</string>
+    <string name="schedule_delete_error">Gagal menghapus jadwal</string>
+
+
+    <string name="schedule_form_initial_date">Pilih Tanggal Perawatan</string>
+    <string name="schedule_form_initial_time">Pilih Waktu Perawatan</string>
+    <string name="schedule_form_select_pet">Pilih Hewan Peliharaan</string>
+    <string name="schedule_form_select_type">Pilih Jenis Perawatan</string>
+    <string name="schedule_form_edit_title">Edit Jadwal</string>
+    <string name="schedule_form_update_button">Simpan Perubahan</string>
+    <string name="schedule_form_not_found">Jadwal tidak ditemukan</string>
+    <string name="schedule_form_no_pets">Tambahkan data hewan terlebih dahulu</string>
+    <string name="schedule_form_error_pet">Pilih hewan peliharaan terlebih dahulu</string>
+    <string name="schedule_form_error_type">Pilih jenis perawatan terlebih dahulu</string>
+    <string name="schedule_form_error_date">Pilih tanggal perawatan</string>
+    <string name="schedule_form_error_time">Pilih waktu perawatan</string>
+    <string name="schedule_form_error_invalid_pet">Pilihan hewan tidak valid</string>
+    <string name="schedule_form_add_success">Jadwal berhasil ditambahkan</string>
+    <string name="schedule_form_update_success">Jadwal berhasil diperbarui</string>
+    <string name="schedule_form_save_error">Gagal menyimpan jadwal</string>
+
+    <string name="schedule_adapter_pet">Untuk: %1$s</string>
+    <string name="schedule_adapter_date">Tanggal: %1$s</string>
+    <string name="schedule_adapter_time">Waktu: %1$s</string>
+    <string name="schedule_adapter_no_notes">Tidak ada catatan tambahan</string>
+    <string name="schedule_adapter_notes">Catatan: %1$s</string>
+
+    <string name="drawer_header_subtitle">Pet Care and Health Tracker</string>
+
+    <string name="login_error_email_required">Email wajib diisi</string>
+    <string name="login_error_email_invalid">Format email tidak valid</string>
+    <string name="login_error_password_required">Password wajib diisi</string>
+    <string name="login_processing">Memproses...</string>
+    <string name="login_success">Login berhasil. Selamat datang!</string>
+    <string name="login_error_network">Tidak dapat terhubung ke internet</string>
+    <string name="login_error_user_not_found">Akun tidak ditemukan atau dinonaktifkan</string>
+    <string name="login_error_credentials">Email atau password salah</string>
+    <string name="login_error_general">Login gagal. Periksa kembali data akun Anda.</string>
+
+    <string name="register_error_name">Nama lengkap wajib diisi</string>
+    <string name="register_error_email_required">Email wajib diisi</string>
+    <string name="register_error_email_invalid">Format email tidak valid</string>
+    <string name="register_error_password_required">Password wajib diisi</string>
+    <string name="register_error_password_length">Password minimal 6 karakter</string>
+    <string name="register_error_confirm_required">Konfirmasi password wajib diisi</string>
+    <string name="register_error_password_mismatch">Password tidak cocok</string>
+    <string name="register_processing">Mendaftarkan...</string>
+    <string name="register_error_session">Akun berhasil dibuat, tetapi sesi tidak ditemukan</string>
+    <string name="register_success">Registrasi berhasil. Selamat datang, %1$s!</string>
+    <string name="register_error_network">Tidak dapat terhubung ke internet</string>
+    <string name="register_error_email_used">Email sudah terdaftar</string>
+    <string name="register_error_weak_password">Password terlalu lemah</string>
+    <string name="register_error_general">Registrasi gagal. Silakan coba kembali.</string>
+
+    <string name="pet_detail_not_found">Data hewan tidak ditemukan</string>
+    <string name="pet_detail_not_filled">Belum diisi</string>
+    <string name="pet_detail_age_format">%1$s %2$s</string>
+    <string name="pet_detail_no_notes">Belum ada catatan</string>
+    <string name="pet_detail_delete_title">Hapus Hewan?</string>
+    <string name="pet_detail_delete_message">Apakah kamu yakin ingin menghapus %1$s?</string>
+    <string name="pet_detail_cancel_button">Batal</string>
+    <string name="pet_detail_delete_success">Data hewan berhasil dihapus</string>
+    <string name="pet_detail_delete_error">Gagal menghapus data hewan</string>
+
+</resources>
